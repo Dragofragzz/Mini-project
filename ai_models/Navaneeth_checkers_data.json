@@ -1,0 +1,19 @@
+{
+    "games_played": 2,
+    "player_wins": 2,
+    "player_win_rate": 100.0,
+    "ai_epochs_trained": 600,
+    "learned_patterns": [
+        "Game 1 length: 18 moves",
+        {
+            "game": 2,
+            "moves": 21,
+            "playstyle": "Balanced & Reactive",
+            "affinity": {
+                "left": 8,
+                "center": 7,
+                "right": 6
+            }
+        }
+    ]
+}
